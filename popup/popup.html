@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinguaSnap</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>LinguaSnap</h1>
+    <p class="subtitle">Your vocabulary companion</p>
+  </header>
+
+  <section class="settings">
+    <label for="target-lang">Translate to:</label>
+    <select id="target-lang">
+      <option value="en">English</option>
+      <option value="es">Spanish</option>
+      <option value="fr">French</option>
+      <option value="de">German</option>
+      <option value="it">Italian</option>
+      <option value="pt">Portuguese</option>
+      <option value="zh">Chinese</option>
+      <option value="ja">Japanese</option>
+      <option value="ko">Korean</option>
+      <option value="ar">Arabic</option>
+      <option value="ru">Russian</option>
+      <option value="hi">Hindi</option>
+    </select>
+  </section>
+
+  <section class="vocab-section">
+    <div class="vocab-header">
+      <h2>Saved Words <span id="vocab-count" class="badge">0</span></h2>
+      <div class="vocab-actions">
+        <button id="export-btn" title="Export as CSV">Export</button>
+        <button id="clear-btn" title="Clear all words">Clear All</button>
+      </div>
+    </div>
+    <div id="vocab-list" class="vocab-list">
+      <p class="empty-state">No words saved yet. Highlight text on any page to get started!</p>
+    </div>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
